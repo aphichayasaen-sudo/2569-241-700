@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1 style="margin-bottom: 0;">ยินดีต้อนรับสู่</h1>
+<h1 style="margin-top: 0; color:rgb(0, 170, 255);">IKEA Family</h1>
+
+<p style="margin-bottom: 0;">สมัครสมาชิก IKEA Family ฟรี!</p>
+<p style="margin-top: 0;">แล้วมาเป็นครอบครัวเดียวกับเราวันนี้เลย</p> 
+<a href="https://family.ikea.co.th/th/benefits">ดูเพิ่มเติม</a>
+
+<p>
+    <label for="firstname">ชื่อ</label><br>
+    <input type="text" id="firstname" name="firstname"
+    required minlength="4" maxlength="20"
+    pattern="[a-zA-Z_]+">
+</p>
+
+<p>
+    <label for="lastname">นามสกุล</label><br>
+    <input type="text" id="lastname" name="lastname"
+    required minlength="4" maxlength="20"
+    pattern="[a-zA-Z0-9_]+">
+</p>
+
+<label>วันเกิด</label>
+<select id="day" name="day"><option value="" selected disabled>วัน</option></select>
+<select id="month" name="month"><option value="" selected disabled>เดือน</option></select>
+<select id="year" name="year"><option value="" selected disabled>ปี</option></select>
+
+<script>
+  for (let d = 1; d <= 31; d++) day.innerHTML += `<option>${d}</option>`;
+  for (let m = 1; m <= 12; m++) month.innerHTML += `<option>${m}</option>`;
+  for (let y = 2026; y >= 1940; y--) year.innerHTML += `<option>${y}</option>`;
+</script>
+
+<p>
+    <label for="email">อีเมล</label><br>
+    <input type="email" id="email" name="email"
+    required autocapitalize="email">
+    <p style="font-size:12px;color:#aaaaaa;">*อีเมลสำหรับรับ eCard ข่าวสาร และข้อเสนอพิเศษ</p>
+</p>
+
+<h5>ป้อนรหัสผ่านด้านล่าง เพื่อเข้าสู่บัญชี IKEA Family ใหม่ของคุณ</h5>
+
+<p>
+    <label for="password">สร้างรหัสผ่าน</label><br>
+    <input type="password" id="password" name="password"
+    required autocapitalize="8" autocomplete="new-password">
+</p>
+
+<p>
+    <label for="confirm">คอนเฟิร์มรหัสผ่าน</label><br>
+    <input type="password" id="confirm" name="confirm"
+    required autocapitalize="8" autocomplete="new-password">
+</p>
+
+<p style="background-color:rgba(176, 176, 176, 0.5);">รหัสผ่านต้องประกอบไปด้วยอักษรขั้นต่ำ 8 ตัวอักษร และต้องมีตัวเลขอย่างน้อย 1 หลัก</p>
+
+<label for="zipcode">รหัสไปรษณีย์</label>
+<input 
+  type="text" id="zipcode" name="zipcode" 
+  placeholder="กรอกรหัสไปรษณีย์ 5 หลัก" 
+  maxlength="5" 
+  pattern="[0-9]{5}" 
+  inputmode="numeric" 
+  required
+>
+</p>
+
+<p>
+    <label for="address">ที่อยู่ 1</label><br>
+    <textarea id="address" name="address"
+    pattern="[a-zA-Z0-9_]+"
+    placeholder="บ้านเลขที่"
+    ></textarea>
+</p>
+
+<p>
+    <label for="้home">ที่อยู่ 2</label><br>
+    <textarea id="home" name="home"
+    pattern="[a-zA-Z0-9_]+"
+    placeholder="ชื่อถนน, ชื่อหมู่บ้าน หรือชื่อคอนโด"
+    ></textarea>
+</p>
+
+<h3>การใช้ชีวิตในบ้านของฉัน</h3>
+<p>ตัวเลือกที่คุณเลือกด้านล่างจะช่วยให้เรามอบข้อเสนอและข่าวสาร ที่เกี่ยวข้องกับคุณ คุณมีสิทธิ์เลือกได้ว่าต้องการแบ่งปันข้อมูลใดกับเราบ้าง</p>
+
+<p>
+<label for="living-status">สถานะความเป็นอยู่</label>
+<select id="living-status" name="living_status">
+  <option value="" selected disabled>เลือก</option>
+  <option value="alone">อาศัยอยู่คนเดียว</option>
+  <option value="together">อาศัยอยู่ด้วยกัน</option>
+</select>
+</p>
+
+<p>
+<label for="ownership">สถานะการเป็นเจ้าของที่อยู่</label>
+<select id="ownership" name="ownership">
+  <option value="" selected disabled>เลือก</option>
+  <option value="owner">เจ้าของบ้าน</option>
+  <option value="rent">บ้านเช่า</option>
+  <option value="undisclosed">ไม่เปิดเผย</option>
+</select>
+</p>
+
+<p>
+<label for="housing">ประเภทที่อยู่อาศัย</label>
+<select id="housing" name="housing">
+  <option value="" selected disabled>เลือก</option>
+  <option value="house">บ้านเดี่ยว</option>
+  <option value="townhome">ทาวน์โฮม/ทาวน์เฮ้าส์</option>
+  <option value="condo">คอนโดมิเนียม/อพาร์ทเม้นท์</option>
+  <option value="shophouse">ห้องแถว/อาคารพาณิชย์</option>
+  <option value="other">อื่นๆ (โปรดระบุ)</option>
+</select>
+</p>
+
+
+<p>
+<label for="store">สโตร์อิเกียที่ใช้บริการ</label>
+<select id="store" name="store">
+  <option value="" selected disabled>เลือก</option>
+  <option value="bangna">อิเกีย บางนา</option>
+  <option value="bangyai">อิเกีย บางใหญ่</option>
+  <option value="phuket">อิเกีย ภูเก็ต</option>
+  <option value="sukhumvit">อิเกีย สุขุมวิท</option>
+  <option value="chiangmai">อิเกีย เชียงใหม่</option>
+  <option value="khonkaen">อิเกีย ขอนแก่น</option>
+</select>
+</p>
+
+<p>
+<label for="language">ภาษาที่เลือก</label>
+<select id="language" name="language">
+  <option value="" selected disabled>เลือก</option>
+  <option value="en">ภาษาอังกฤษ</option>
+  <option value="th">ภาษาไทย</option>
+</select>
+</p>
+
+<hr>
+
+<label>
+  <input type="checkbox" name="marketing">
+  ข้าพเจ้าเข้าใจว่าอาจมีการใช้งานข้อมูลส่วนบุคคลของข้าพเจ้าเพื่อวัตถุประสงค์ด้านการตลาด และข้าพเจ้ายินยอมรับข้อมูลทางการตลาดและการสื่อสารอื่นๆ ผ่านช่องทางต่อไปนี้
+</label>
+
+<div>
+  <label><input type="checkbox" name="channel_email"> อีเมล</label>
+  <label><input type="checkbox" name="channel_sms"> ข้อความ sms</label>
+</div>
+
+<label>
+  <input type="checkbox" name="consent_ikea">
+  ข้าพเจ้ายินยอมให้บริษัท อิคาโน่ (ประเทศไทย) จำกัด เก็บรวบรวม ใช้งานและเปิดเผยข้อมูลส่วนบุคคลของข้าพเจ้าเพื่อสมัครสมาชิก IKEA Family
+</label>
+
+<label>
+  <input type="checkbox" name="accept_terms">
+  ข้าพเจ้าได้อ่านและทำความเข้าใจ <a href="https://family.ikea.co.th/th/terms">ข้อตกลงการใช้งาน</a> และ <a href="https://www.ikea.com/th/th/customer-service/privacy-policy/personal-data-protection-policy-pubf038ad0b/">นโยบายความเป็นส่วนตัว</a> ของบริษัท อิคาโน่ (ประเทศไทย) จำกัด
+</label>
+
+<p>ป้อนหมายเลขโทรศัพท์ของคุณเพื่อเปิดใช้งานสมาชิก IKEA Family</p>
+
+<label for="phone">หมายเลขโทรศัพท์มือถือ</label>
+<div>
+  <span>+66</span>
+  <input type="tel" id="phone" name="phone" placeholder="Mobile number">
+</div>
+
+<button type="button">ส่งรหัสเปิดใช้งาน</button>
+
+</body>
+</html>
